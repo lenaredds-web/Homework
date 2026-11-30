@@ -10,9 +10,11 @@ import java.util.Scanner;
 // Вычитатель
 
 
+
     interface Calculable {
         int calculate(int a, int b);
     }
+
 
 
     class Adder implements Calculable { // Сумматор
