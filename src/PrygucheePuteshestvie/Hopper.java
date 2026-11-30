@@ -35,7 +35,7 @@ import java.util.Scanner;
 
 
             List<Point> route = new ArrayList<>();
-            System.out.print("Введите координаты " + n + " точек через пробел (по 2 числа на строку):");
+            System.out.print("Введите координаты " + n + " точек перемещения Тёмы через пробел (по 2 числа на строку):");
             for (int i = 0; i < n; i++) {
                 long ax = scanner.nextLong();
                 long ay = scanner.nextLong();
